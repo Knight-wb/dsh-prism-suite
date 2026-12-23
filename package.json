@@ -1,0 +1,79 @@
+{
+  "name": "dsh-prism-suite",
+  "version": "1.3.3",
+  "description": "All-in-one optical theme & pixel companions suite for DeepSeek Harness: four palettes, ASCII ripple matrix, horizon aurora, prism rim glow, flowing crystal effort slider, 4 pixel companions with seasonal decor, props, emotions, skits & 12 session reactions. · 棱镜主题套件：光学主题 + 像素桌宠一体化插件。",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/Knight-wb/dsh-prism-suite#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Knight-wb/dsh-prism-suite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Knight-wb/dsh-prism-suite/issues"
+  },
+  "icon": "./assets/icon.svg",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./assets/icon.svg"
+  },
+  "files": [
+    "lib",
+    "locale/*.json",
+    "docs/DETAIL*.md",
+    "assets/icon.svg",
+    "assets/icon-256.png",
+    "cordis.patch.yml",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_NOTICES.md",
+    "CHANGELOG.md",
+    "README.md",
+    "README.en.md"
+  ],
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "cordis",
+    "webgl2",
+    "shader",
+    "optical-ui",
+    "ascii-ripple",
+    "pixel-pet",
+    "theme"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    },
+    "compatibility": {
+      "dshReleases": {
+        "0.2.1-rc.3": "compatible",
+        "0.2.2-alpha.2": "compatible",
+        "0.2.2-rc.1": "compatible"
+      }
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "npm run build",
+    "test": "node --test test/*.test.mjs",
+    "install:dsh": "node scripts/install-dsh.mjs",
+    "uninstall:dsh": "node scripts/uninstall-dsh.mjs"
+  },
+  "dependencies": {}
+}

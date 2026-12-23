@@ -1,0 +1,47 @@
+Prism Suite (dsh-prism-suite v1.3.3)
+Licensed under the MIT License. See `LICENSE` and `THIRD_PARTY_NOTICES.md`.
+
+================================================================================
+1. UPSTREAM BASELINE (MIT LICENSE)
+================================================================================
+
+This project is derived from:
+  - Project: dsh-obsidian-prism v1.1.0
+  - Author:  xzjhhh & Obsidian Prism Contributors
+  - Source:  https://github.com/xzjhhh/dsh-obsidian-prism
+  - License: MIT License (retained in full in `LICENSE` & `THIRD_PARTY_NOTICES.md`)
+
+Key additions in this release:
+  - DSH host theme attribute observer (`data-ds-theme-source`, `data-ds-dark-theme`,
+    `data-ds-light-theme`) for reliable auto dark/light switching.
+  - Right-edge frosted settings dock (`src/ui/prism-dock.js`, `Alt+Shift+P`,
+    resizable 320-620px) and draggable floating entry pill with show/hide toggle.
+  - Clean-room MIT pixel companion stage (`src/engines/pixel-companions-art.js`,
+    `src/engines/companion-props.js`, `src/engines/seasonal-decor.js`,
+    `src/engines/whale-companions.js`): Starwhale, Coral Crab, Bubble Mini, and
+    Pinch Mini with seasonal decor, 7 props, 5 emotions, 5 skits, 12 session
+    reactions, and particle VFX.
+  - Flowing crystal effort slider, atmosphere wash & UI refinement across all four palettes.
+
+================================================================================
+2. DESIGN & CONCEPT INSPIRATION (ZERO GPL CODE INCLUDED)
+================================================================================
+
+Visual style and interaction concepts are gratefully inspired by:
+  - Project: Obsidian Prism (Google Antigravity appearance plugin)
+  - Author:  RMvdesi (GitHub: https://github.com/RMvdesi · Bilibili: @泷MvI-ng)
+  - Source:  https://github.com/RMvdesi/obsidian-prism
+  - Note:    RMvdesi/obsidian-prism is licensed under GPL-3.0-only. No source
+             code, stylesheets, shader files, or pixel sprite arrays from
+             RMvdesi/obsidian-prism are included in this MIT distribution.
+
+Additional ecosystem inspiration is gratefully credited to:
+  - wp3171216237/dsh-TUI (pixel whale companion concept, MIT License)
+  - claudenoshujin/claude-web (mascot pile & micro-ecology interaction inspiration)
+
+================================================================================
+3. NON-AFFILIATION & NON-ENDORSEMENT DISCLAIMER
+================================================================================
+
+This is an independent open-source project. It is not officially affiliated with,
+endorsed by, or maintained by DeepSeek, Google LLC, RMvdesi, or xzjhhh.
